@@ -1,8 +1,6 @@
 const fs = require("fs");
 const path = require("path");
 
-const BUN_IMAGES = new Set(["bun_bottom.png", "bun_top.png"]);
-
 const getIngredientsFromImages = () => {
   const imageDirectory = path.join(__dirname, "..", "img");
 
@@ -13,7 +11,6 @@ const getIngredientsFromImages = () => {
   const files = fs
     .readdirSync(imageDirectory)
     .filter((file) => file.toLowerCase().endsWith(".png"))
-    .filter((file) => !BUN_IMAGES.has(file))
     .sort((a, b) => a.localeCompare(b));
 
   return files.map((file, index) => ({
