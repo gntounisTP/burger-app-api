@@ -117,6 +117,14 @@ Notes:
   - `bun_bottom.png`
   - `bun_top.png`
 
+## Vercel Deploy
+
+This project includes a `vercel.json` config that:
+
+- Deploys the Express app through `api/index.js`.
+- Serves the `img` folder as static assets.
+- Keeps image access available at `GET /img/<filename>` in production.
+
 ## Project Structure
 
 ```text
